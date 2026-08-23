@@ -1,4 +1,4 @@
-#### E-Commerce Sales Analysis – Brazilian E-Commerce Dataset
+## E-Commerce Sales Analysis – Brazilian E-Commerce Dataset
 
 ## Project Overview
 This project analyzes a Brazilian e-commerce dataset using MySQL, SQL, and Power BI to understand sales performance, customer behavior, order trends, product performance, seller performance, payment patterns, and customer reviews.
