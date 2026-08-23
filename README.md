@@ -34,61 +34,62 @@ product_category_name_translation – Product category name translations
 
 
 ## Tools & Technologies
-MySQL
-SQL
-Power BI
-Power Query
-DAX
-CSV datasets
-Data Cleaning & Transformation
-Data Analysis
-Data Visualization
-Relational Database Concepts
+> MySQL
+> SQL
+> Power BI
+> Power Query
+> DAX
+> CSV datasets
+> Data Cleaning & Transformation
+> Data Analysis
+> Data Visualization
+> Relational Database Concepts
 
 
 ## Project Workflow
 1. Data Import & Preparation
-Imported multiple CSV datasets into MySQL.
-Created tables for each dataset.
-Assigned appropriate data types.
-Checked record counts and data consistency.
-Identified relationships between datasets.
-Prepared data for analysis.
+> Imported multiple CSV datasets into MySQL.
+> Created tables for each dataset.
+> Assigned appropriate data types.
+> Checked record counts and data consistency.
+> Identified relationships between datasets.
+> Prepared data for analysis.
 
 2. SQL Data Analysis
 Performed SQL analysis using:
-SELECT
-WHERE
-GROUP BY
-ORDER BY
-Aggregate functions
-INNER JOIN
-LEFT JOIN
-Subqueries
-CASE statements
-CTEs
-Window functions
-Date-based analysis
-Ranking and comparative analysis
-Analyzed sales, orders, products, customers, sellers, payments, reviews, and product categories.
+> SELECT
+> WHERE
+> GROUP BY
+> ORDER BY
+> Aggregate functions
+> INNER JOIN
+> LEFT JOIN
+> Subqueries
+> CASE statements
+> CTEs
+> Window functions
+> Date-based analysis
+> Ranking and comparative analysis
+> Analyzed sales, orders, products, customers, sellers, payments, reviews, and product categories.
 
 3. Power BI Dashboard
 Created an interactive Power BI dashboard to transform the analyzed data into meaningful business insights.
 The dashboard included:
-KPI cards
-Sales/revenue analysis
-Order analysis
-Product and category performance
-Seller performance
-Customer analysis
-Payment method analysis
-Review/rating analysis
-Interactive filters and slicers
-Charts and visual comparisons
+> KPI cards
+> Sales/revenue analysis
+> Order analysis
+> Product and category performance
+> Seller performance
+> Customer analysis
+> Payment method analysis
+> Review/rating analysis
+> Interactive filters and slicers
+> Charts and visual comparisons
 
 5. Business Insights
 Used SQL analysis and Power BI visualizations to identify trends, compare performance, and support data-driven business decisions.
-Key Analysis Areas
+
+## Key Analysis Areas
 Sales & Orders
 Analyzed order volume, sales values, and order trends to understand overall e-commerce performance.
 
@@ -111,43 +112,43 @@ Analyzed customer review scores to evaluate customer satisfaction and identify p
 ## Power BI Dashboard
 The Power BI dashboard provides an interactive view of the e-commerce business performance.
 Users can explore the data using different filters and slicers to analyze:
-Revenue
-Orders
-Products
-Customers
-Sellers
-Categories
-Payment methods
-Customer reviews
+> Revenue
+> Orders
+> Products
+> Customers
+> Sellers
+> Categories
+> Payment methods
+> Customer reviews
 
 
 ## Business Insights
-The analysis can help businesses:
-Identify high-performing products and categories.
-Understand customer purchasing patterns.
-Compare seller performance.
-Monitor payment preferences.
-Evaluate customer satisfaction.
-Identify sales trends and performance gaps.
-Support data-driven e-commerce decision-making.
+> The analysis can help businesses:
+> Identify high-performing products and categories.
+> Understand customer purchasing patterns.
+> Compare seller performance.
+> Monitor payment preferences.
+> Evaluate customer satisfaction.
+> Identify sales trends and performance gaps.
+> Support data-driven e-commerce decision-making.
 
 
 ## Skills Demonstrated
-SQL
-MySQL
-Power BI
-Power Query
-DAX
-Data Cleaning
-Data Transformation
-Data Modeling
-Data Visualization
-Exploratory Data Analysis
-Relational Database Analysis
-Business Analysis
-Business Intelligence
-Data Interpretation
-Analytical Thinking
+>SQL
+> MySQL
+> Power BI
+> Power Query
+> DAX
+> Data Cleaning
+> Data Transformation
+> Data Modeling
+> Data Visualization
+> Exploratory Data Analysis
+> Relational Database Analysis
+> Business Analysis
+> Business Intelligence
+> Data Interpretation
+> Analytical Thinking
 
 
 ## Author
