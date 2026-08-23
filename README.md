@@ -6,6 +6,7 @@ The project involved importing and preparing multiple related datasets, performi
 
  
 ## Business Objective
+
 The main objective of this project is to analyze e-commerce data and generate actionable insights related to:
 Sales and revenue performance
 Order trends
