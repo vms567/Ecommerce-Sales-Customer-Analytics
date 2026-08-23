@@ -215,7 +215,26 @@ The analysis can help businesses:
 ```text
 E-Commerce-SQL-PowerBI-Analysis/
 │
-├── dataset/
+|-- Screenshots/
+|   |-- Average_customer_spend_dax.png
+|   |-- Category_revenue_%.png
+|   |-- Category_review_rankn_dax.png
+|   |-- Customer_analysis.png
+|   |-- Customer_order_frequency_Dax.png
+|   |-- Customer_satisfaction&Reviews.png
+|   |-- Ecommerce_performance_dashboard.png
+|   |-- Executive_overview.png
+|   |-- Late_delivery_rate_dax.png
+|   |-- Positive_review_rate_dax.png
+|   |-- Products&Sales_analysis.png
+|   |-- Repeat_customers_dax.png
+|   |-- Review_category_dax.png
+|   |-- Seller&Logistics_analysis.png
+|   |-- average_delivery_days_dax.png
+|   |-- avg_orders_per_cutomer_dax.png
+|   |-- one_time_customer_dax.png
+|
+├── Ecommerce_dataset/
 │   ├── customers.csv
 │   ├── geolocation.csv
 │   ├── order_items.csv
@@ -227,8 +246,11 @@ E-Commerce-SQL-PowerBI-Analysis/
 │   └── product_category_name_translation.csv
 │
 ├── SQL_script_docs/
-│   └── ecommerce_analysis.sql
-│
+│   └── ecommerce_analysis.sql 
+│   |-  SQL_Ecommerce_data_analysis
+|   |-  SQL_views_creation
+|   |-  Table_Creation
+|
 ├── project_ecommerce1/
 │   └── ecommerce_dashboard.pbix
 │
