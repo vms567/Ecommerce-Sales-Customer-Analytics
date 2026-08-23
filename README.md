@@ -226,10 +226,10 @@ E-Commerce-SQL-PowerBI-Analysis/
 │   ├── sellers.csv
 │   └── product_category_name_translation.csv
 │
-├── sql/
+├── SQL_script_docs/
 │   └── ecommerce_analysis.sql
 │
-├── powerbi/
+├── project_ecommerce1/
 │   └── ecommerce_dashboard.pbix
 │
 └── README.md
