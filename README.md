@@ -246,13 +246,24 @@ E-Commerce-SQL-PowerBI-Analysis/
 │   └── product_category_name_translation.csv
 │
 ├── SQL_script_docs/
-│   └── ecommerce_analysis.sql 
-│   |-  SQL_Ecommerce_data_analysis
-|   |-  SQL_views_creation
-|   |-  Table_Creation
+│   └── SQL_Ecommerce_data_analysis.sql 
+│     └──
+|         |-- sql_Advanced_Analysis.sql
+|         |-- sql_Customer_Satisfaction_Analysis.sql
+|         |-- sql_Delivery&Logistic_ Analysis.sql
+|         |-- sql_Exploratory_ Analysis_Sales Performance.sql
+|         |-- sql_Payment&Revenue_Analysis,.sql
+|         |-- sql_Product&Category_Performance _Analysis.sql
+|         |-- sql_Seller_Performance_Analysis.sql
+|         |-- sql_customer_analysis.sql
+|         |-- sql_data-audit_analysis.sql 
+|        
+|        
+└──   .gitignore      
+|   
 |
-├── project_ecommerce1/
-│   └── ecommerce_dashboard.pbix
+├
+└── ecommerce_dashboard.pbix
 │
 └── README.md
 ```
