@@ -256,14 +256,29 @@ E-Commerce-SQL-PowerBI-Analysis/
 |         |-- sql_Product&Category_Performance _Analysis.sql
 |         |-- sql_Seller_Performance_Analysis.sql
 |         |-- sql_customer_analysis.sql
-|         |-- sql_data-audit_analysis.sql 
-|        
+|         |-- sql_data-audit_analysis.sql
+|
+|    └── SQL_ views_ceation
+|         |-- sql_views.sql
+|
+|    └── Table_Creation
+|        |-- sql_category_translation_table.sql
+|        |-- sql_customers_table.sql
+|        |-- sql_geolocation_table.sql
+|        |-- sql_orderitems_table.sql
+|        |-- sql_orders_table.sql
+|        |-- sql_payments_table.sql
+|        |-- sql_products_table.sql
+|        |-- sql_review_table.sql
+|        |-- sql_sellers_table.sql
+|           
 |        
 └──   .gitignore      
 |   
 |
 ├
 └── ecommerce_dashboard.pbix
+|
 │
 └── README.md
 ```
