@@ -273,7 +273,10 @@ E-Commerce-SQL-PowerBI-Analysis/
 |        |-- sql_sellers_table.sql
 |           
 |        
-└──   .gitignore      
+└──  .gitignore
+|
+|
+└── Project_Report.pdf1.pdf     
 |   
 |
 ├
